@@ -226,7 +226,7 @@ public class ApiController {
         g.languageCode = in.languageCode();
         g.languageName = in.languageName();
         g.contactEmail = in.contactEmail();
-        g.status = GroupStatus.PENDING;
+        g.status = GroupStatus.APPROVED;
         g.submissionCode = newSubmissionCode();
         groups.save(g);
 

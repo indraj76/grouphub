@@ -30,7 +30,9 @@ export default function AddGroup() {
     } catch (x) { setApiErr(errMsg(x)) } finally { setBusy(false) } }
   if (done) return <div className="mx-auto max-w-xl px-4 py-20 text-center">
     <h1 className="text-2xl font-extrabold text-brand">Submitted!</h1>
-    <p className="mt-3 text-gray-600">Your group has been submitted successfully. It will be reviewed before appearing publicly.</p>
+  <p className="mt-3 text-gray-600">
+    Your group has been published successfully! It is now available for everyone to discover and join.
+  </p>
     {code && <div className="card mt-6 p-5 hover:translate-y-0">
       <p className="text-sm text-gray-600">Your submission code. Save it to check your status later:</p>
       <p className="mt-2 select-all text-2xl font-extrabold tracking-wider">{code}</p>
