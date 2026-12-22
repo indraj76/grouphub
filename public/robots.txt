@@ -1,0 +1,10 @@
+
+User-agent: *
+Allow: /
+
+Disallow: /admin/
+Disallow: /add-group
+Disallow: /my-submissions
+Disallow: /search
+
+Sitemap: https://grouphub.us.cc/sitemap.xml
