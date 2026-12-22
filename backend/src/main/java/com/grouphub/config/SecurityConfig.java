@@ -43,12 +43,14 @@ public class SecurityConfig {
     CorsConfigurationSource corsConfigurationSource() {
         CorsConfiguration c = new CorsConfiguration();
 
-        c.setAllowedOrigins(List.of(
-            "http://localhost:5173",
-            "http://127.0.0.1:5173",
-            "https://grouphub-jade.vercel.app",
-            "https://grouphub-ivw7.onrender.com"
-        ));
+       c.setAllowedOrigins(List.of(
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "https://grouphub-jade.vercel.app",
+    "https://grouphub-ivw7.onrender.com",
+    "https://grouphub.us.cc",
+    "https://www.grouphub.us.cc"
+));
 
         c.setAllowedMethods(List.of(
             "GET", "POST", "PUT", "PATCH",
