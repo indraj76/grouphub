@@ -46,6 +46,8 @@ public class SecurityConfig {
        c.setAllowedOrigins(List.of(
     "http://localhost:5173",
     "http://127.0.0.1:5173",
+    "https://addgroups.in",
+    "https://www.addgroups.in",
     "https://grouphub-jade.vercel.app",
     "https://grouphub-ivw7.onrender.com",
     "https://grouphub.us.cc",
